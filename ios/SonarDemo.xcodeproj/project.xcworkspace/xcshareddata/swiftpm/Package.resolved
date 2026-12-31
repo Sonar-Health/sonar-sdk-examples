@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Sonar-Health/sonar-ios-sdk.git",
       "state" : {
-        "revision" : "2faf7e9dae1b705a73c115a3a4ae0f1d87e7a87e",
-        "version" : "0.1.7"
+        "revision" : "5edd3296275b0f1bd5d4f24369c646cd26b2a98a",
+        "version" : "0.1.9"
       }
     }
   ],
